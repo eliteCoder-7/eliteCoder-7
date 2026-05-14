@@ -1,0 +1,32 @@
+@keyframes cards-top {
+    0% {
+        transform: translateX(-100px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+@keyframes cards-bottom {
+    0% {
+        transform: translateX(100px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+.naruto, .kakashi, .sasuke {
+    animation: cards-top 1s ease-in-out;
+    transition: transform 0.4s ease;
+}
+.naruto:hover, .kakashi:hover, .sasuke:hover, .gaara:hover, .rocklee:hover, .sakura:hover, .rock-lee:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(156, 156, 156, 0.5);
+}
+
+.gaara, .rock-lee, .sakura {
+    animation: cards-bottom 1s ease-in-out;
+    transition: transform 0.4s ease;
+}
+body{
+    /* background:linear-gradient(to right, darkgray,darkblue) ; */
+}
